@@ -22,3 +22,12 @@ Semantic-release
     "@semantic-release/release-notes-generator"
   ]}
 ```
+
+Securing .npmrc in docker images:
+  https://www.alexandraulsh.com/2018/06/25/docker-npmrc-security/
+
+Problems:
+  - Setting up slack notifications
+  - Setup semantic-release
+  - Pre/post version scripts along with semantic-release
+  - Publishing to github package registry
