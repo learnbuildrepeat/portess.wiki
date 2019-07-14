@@ -22,6 +22,7 @@ Semantic-release
     "@semantic-release/release-notes-generator"
   ]}
 ```
+https://medium.com/@schalkneethling/automate-package-releases-with-semantic-release-and-commitizen-d7d4c337f04f
 
 Securing .npmrc in docker images:
   https://www.alexandraulsh.com/2018/06/25/docker-npmrc-security/
